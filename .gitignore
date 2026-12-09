@@ -1,0 +1,17 @@
+# environment
+.venv/
+__pycache__/
+*.pyc
+.pytest_cache/
+.DS_Store
+
+# data: never commit or share. PERSUADE 2.0 essays were written by students, most of them minors, with demographic labels
+data/
+
+# per-text score caches (large, and PERSUADE scores are row level)
+results/scores/
+*.tmp
+
+# any parquet file and local scratch
+*.parquet
+.claude/

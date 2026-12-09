@@ -1,0 +1,49 @@
+# Evaluation configuration. Frozen values are mirrored in docs/evaluation_contract.md.
+seed: 261
+
+paths:
+  raw: data/raw
+  processed: data/processed
+  scores: results/scores
+  runs: results/runs
+  tables: results/tables
+  figures: results/figures
+
+models:
+  # base model = Binoculars observer = Fast-DetectGPT sampling (reference) model
+  # instruct model = Binoculars performer = Fast-DetectGPT scoring model
+  primary:
+    base: Qwen/Qwen2.5-1.5B
+    base_revision: 8faed761d45a263340a0528343f099c05c9a4323
+    instruct: Qwen/Qwen2.5-1.5B-Instruct
+    instruct_revision: 989aa7980e4cf806f80c7fef2b1adb7bc71aa306
+  fallback:
+    base: Qwen/Qwen2.5-0.5B
+    base_revision: 060db6499f32faf8b98477b0a26969ef7d8b9987
+    instruct: Qwen/Qwen2.5-0.5B-Instruct
+    instruct_revision: 7ae557604adf67be50417f59c2c2f167def9a775
+  check:   # used only for the cross-check against the official formulas (fp32, CPU)
+    base: Qwen/Qwen2.5-0.5B
+    base_revision: 060db6499f32faf8b98477b0a26969ef7d8b9987
+    instruct: Qwen/Qwen2.5-0.5B-Instruct
+    instruct_revision: 7ae557604adf67be50417f59c2c2f167def9a775
+
+scoring:
+  device: mps
+  dtype: float16
+  max_tokens: 512          # truncation, in tokens of the shared tokenizer
+  min_tokens: 64           # exclusion rule, applied before any split
+  token_budget: 2048       # padded tokens per forward batch (fastest in the pilot sweep)
+  pad_multiple: 64         # length buckets
+  vocab_chunk_tokens: 128  # positions per fp32 statistics chunk (512 swapped on 16 GB)
+
+design:
+  alpha: 0.01
+  alpha_grid: [0.005, 0.01, 0.02, 0.05]
+  raid_cal_share: 0.70
+  n_folds: 5
+  pilot_persuade: 300
+  pilot_raid_ai: 200          # rounded up to 19 per generator, so 209 texts in all
+  raid_ai_per_generator: 50
+  persuade_chunk: 1000
+  mc_null_draws: 20000

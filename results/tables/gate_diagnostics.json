@@ -1,0 +1,177 @@
+{
+  "n_cal": 9328,
+  "n_holdout": 3998,
+  "k": 9236,
+  "holdout_share_by_domain": {
+    "abstracts": 0.3075,
+    "books": 0.3021,
+    "news": 0.291,
+    "poetry": 0.2902,
+    "recipes": 0.3047,
+    "reddit": 0.3019,
+    "reviews": 0.3085,
+    "wiki": 0.2985
+  },
+  "recompute_max_abs_diff": {
+    "fastdetectgpt": 0.0,
+    "binoculars": 0.0
+  },
+  "run_id_by_split": {
+    "20261116-182239-qwen2.5-1.5b_float16": {
+      "cal": 187,
+      "holdout": 77
+    },
+    "20261116-183308-qwen2.5-1.5b_float16": {
+      "cal": 9141,
+      "holdout": 3921
+    }
+  },
+  "duplicates": {
+    "rows": 195,
+    "groups": 96,
+    "groups_across_splits": 46,
+    "rows_by_domain": {
+      "news": 112,
+      "poetry": 70,
+      "reddit": 13
+    }
+  },
+  "fastdetectgpt": {
+    "tau": 1.8910978414253878,
+    "cal_above_tau": 92,
+    "holdout_flags": 27,
+    "expected": 39.855718726551615,
+    "betabinom_cdf": 0.04175863553375336,
+    "ks_p": 0.13302817644809248,
+    "mannwhitney_p": 0.07404195393783108,
+    "alpha_sweep": {
+      "0.002": {
+        "flags": 4,
+        "expected": 7.714010076106764,
+        "cdf": 0.1642972676969321
+      },
+      "0.005": {
+        "flags": 13,
+        "expected": 19.713581305606173,
+        "cdf": 0.1138911524957614
+      },
+      "0.01": {
+        "flags": 27,
+        "expected": 39.855718726551615,
+        "cdf": 0.04175863553375336
+      },
+      "0.02": {
+        "flags": 63,
+        "expected": 79.71143745310323,
+        "cdf": 0.057229357923462676
+      },
+      "0.05": {
+        "flags": 182,
+        "expected": 199.70714974809732,
+        "cdf": 0.14748780001091638
+      },
+      "0.1": {
+        "flags": 367,
+        "expected": 399.41429949619464,
+        "cdf": 0.07785329113938344
+      },
+      "0.25": {
+        "flags": 959,
+        "expected": 999.3928609711652,
+        "cdf": 0.1109492989271304
+      },
+      "0.5": {
+        "flags": 1970,
+        "expected": 1998.7857219423304,
+        "cdf": 0.22706513624796773
+      }
+    },
+    "resplits": {
+      "draws": 5000,
+      "mean": 39.9576,
+      "share_at_or_below": 0.0404
+    },
+    "dup_rows_above_tau": {
+      "cal": 1,
+      "holdout": 1
+    },
+    "dedup_sensitivity": {
+      "n_cal": 9259,
+      "n_holdout": 3968,
+      "flags": 25,
+      "interval": [
+        26,
+        55
+      ]
+    }
+  },
+  "binoculars": {
+    "tau": -0.8929320276558151,
+    "cal_above_tau": 92,
+    "holdout_flags": 25,
+    "expected": 39.855718726551615,
+    "betabinom_cdf": 0.02037650535853254,
+    "ks_p": 0.15804100264743706,
+    "mannwhitney_p": 0.06023685815680801,
+    "alpha_sweep": {
+      "0.002": {
+        "flags": 2,
+        "expected": 7.714010076106764,
+        "cdf": 0.03537301870791966
+      },
+      "0.005": {
+        "flags": 11,
+        "expected": 19.713581305606173,
+        "cdf": 0.04824969172937843
+      },
+      "0.01": {
+        "flags": 25,
+        "expected": 39.855718726551615,
+        "cdf": 0.02037650535853254
+      },
+      "0.02": {
+        "flags": 52,
+        "expected": 79.71143745310323,
+        "cdf": 0.0028292119327057007
+      },
+      "0.05": {
+        "flags": 172,
+        "expected": 199.70714974809732,
+        "cdf": 0.04604063879482225
+      },
+      "0.1": {
+        "flags": 360,
+        "expected": 399.41429949619464,
+        "cdf": 0.04095297997127543
+      },
+      "0.25": {
+        "flags": 959,
+        "expected": 999.3928609711652,
+        "cdf": 0.1109492989271304
+      },
+      "0.5": {
+        "flags": 1955,
+        "expected": 1998.7857219423304,
+        "cdf": 0.12599272827025976
+      }
+    },
+    "resplits": {
+      "draws": 5000,
+      "mean": 39.779,
+      "share_at_or_below": 0.0222
+    },
+    "dup_rows_above_tau": {
+      "cal": 0,
+      "holdout": 0
+    },
+    "dedup_sensitivity": {
+      "n_cal": 9259,
+      "n_holdout": 3968,
+      "flags": 25,
+      "interval": [
+        26,
+        55
+      ]
+    }
+  }
+}

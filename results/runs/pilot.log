@@ -1,0 +1,121 @@
+W1116 17:53:20.208000 80433 torch/distributed/elastic/multiprocessing/redirects.py:35] NOTE: Redirects are currently not supported in MacOs.
+Loading weights:   0%|          | 0/338 [00:00<?, ?it/s]Loading weights:   0%|          | 1/338 [00:01<09:48,  1.75s/it]Loading weights:  54%|█████▍    | 183/338 [00:01<00:01, 129.53it/s]Loading weights:  71%|███████▏  | 241/338 [00:02<00:00, 130.80it/s]Loading weights:  83%|████████▎ | 279/338 [00:02<00:00, 105.69it/s]Loading weights:  90%|█████████ | 305/338 [00:03<00:00, 102.54it/s]Loading weights:  96%|█████████▌| 325/338 [00:03<00:00, 108.80it/s]Loading weights: 100%|██████████| 338/338 [00:03<00:00, 95.34it/s] 
+Loading weights:   0%|          | 0/338 [00:00<?, ?it/s]Loading weights:   0%|          | 1/338 [00:01<09:42,  1.73s/it]Loading weights:  51%|█████     | 171/338 [00:01<00:01, 122.55it/s]Loading weights:  67%|██████▋   | 226/338 [00:02<00:01, 104.06it/s]Loading weights:  77%|███████▋  | 260/338 [00:03<00:00, 90.96it/s] Loading weights:  84%|████████▎ | 283/338 [00:03<00:00, 82.59it/s]Loading weights:  89%|████████▉ | 300/338 [00:03<00:00, 81.39it/s]Loading weights:  93%|█████████▎| 314/338 [00:03<00:00, 86.68it/s]Loading weights:  97%|█████████▋| 328/338 [00:04<00:00, 69.76it/s]Loading weights: 100%|██████████| 338/338 [00:04<00:00, 79.12it/s]
+Loading weights:   0%|          | 0/338 [00:00<?, ?it/s]Loading weights:   0%|          | 1/338 [00:04<23:21,  4.16s/it]Loading weights:  25%|██▌       | 85/338 [00:04<00:08, 28.13it/s]Loading weights:  51%|█████     | 171/338 [00:04<00:02, 65.21it/s]Loading weights:  68%|██████▊   | 231/338 [00:05<00:01, 64.39it/s]Loading weights:  80%|███████▉  | 270/338 [00:05<00:00, 68.09it/s]Loading weights:  88%|████████▊ | 298/338 [00:06<00:00, 70.15it/s]Loading weights:  94%|█████████▍| 319/338 [00:06<00:00, 71.03it/s]Loading weights:  99%|█████████▉| 336/338 [00:06<00:00, 75.06it/s]Loading weights: 100%|██████████| 338/338 [00:06<00:00, 51.15it/s]
+Loading weights:   0%|          | 0/338 [00:00<?, ?it/s]Loading weights:   0%|          | 1/338 [00:01<06:39,  1.19s/it]Loading weights:  51%|█████     | 171/338 [00:01<00:01, 156.56it/s]Loading weights:  62%|██████▏   | 210/338 [00:01<00:01, 123.74it/s]Loading weights:  70%|██████▉   | 235/338 [00:02<00:00, 105.41it/s]Loading weights:  75%|███████▍  | 253/338 [00:02<00:00, 102.38it/s]Loading weights:  79%|███████▉  | 268/338 [00:02<00:00, 84.49it/s] Loading weights:  83%|████████▎ | 279/338 [00:03<00:00, 83.79it/s]Loading weights:  86%|████████▌ | 291/338 [00:03<00:00, 78.60it/s]Loading weights:  90%|████████▉ | 303/338 [00:03<00:00, 71.66it/s]Loading weights:  93%|█████████▎| 315/338 [00:03<00:00, 69.76it/s]Loading weights:  97%|█████████▋| 327/338 [00:03<00:00, 71.01it/s]Loading weights: 100%|██████████| 338/338 [00:03<00:00, 87.44it/s]
+18:06:44 fp16 scores done, computing fp32 CPU reference
+Loading weights:   0%|          | 0/338 [00:00<?, ?it/s]Loading weights:   0%|          | 1/338 [00:01<06:43,  1.20s/it]Loading weights:  54%|█████▍    | 183/338 [00:01<00:00, 192.57it/s]Loading weights:  83%|████████▎ | 280/338 [00:01<00:00, 183.67it/s]Loading weights: 100%|██████████| 338/338 [00:02<00:00, 159.42it/s]
+Loading weights:   0%|          | 0/338 [00:00<?, ?it/s]Loading weights:   0%|          | 1/338 [00:01<06:10,  1.10s/it]Loading weights:  54%|█████▍    | 183/338 [00:01<00:00, 205.59it/s]Loading weights:  81%|████████  | 273/338 [00:01<00:00, 180.62it/s]Loading weights:  97%|█████████▋| 329/338 [00:03<00:00, 88.89it/s] Loading weights: 100%|██████████| 338/338 [00:03<00:00, 102.27it/s]
+18:07:52 {
+ "texts": 30,
+ "nonfinite_fp16": 0,
+ "max_abs_fp16_head_fp16": {
+  "fastdetectgpt": 0.008909803399776983,
+  "binoculars": 0.000646476249031025
+ },
+ "max_abs_fp16_head_fp32": {
+  "fastdetectgpt": 0.010304154580834446,
+  "binoculars": 0.0006039536422175473
+ },
+ "reference_sd": {
+  "fastdetectgpt": 2.0566395532742883,
+  "binoculars": 0.12044413665718341
+ },
+ "spearman_fp16_vs_ref": {
+  "fastdetectgpt": 1.0,
+  "binoculars": 1.0
+ }
+}
+Loading weights:   0%|          | 0/338 [00:00<?, ?it/s]Loading weights:   0%|          | 1/338 [00:01<06:17,  1.12s/it]Loading weights:  54%|█████▍    | 183/338 [00:01<00:00, 206.68it/s]Loading weights:  86%|████████▌ | 290/338 [00:01<00:00, 209.76it/s]Loading weights: 100%|██████████| 338/338 [00:02<00:00, 163.01it/s]
+Loading weights:   0%|          | 0/338 [00:00<?, ?it/s]Loading weights:   0%|          | 1/338 [00:01<08:17,  1.48s/it]Loading weights:  51%|█████     | 171/338 [00:01<00:01, 144.13it/s]Loading weights:  70%|███████   | 238/338 [00:02<00:00, 147.38it/s]Loading weights:  83%|████████▎ | 282/338 [00:02<00:00, 110.20it/s]Loading weights:  92%|█████████▏| 311/338 [00:02<00:00, 114.94it/s]Loading weights:  99%|█████████▉| 335/338 [00:03<00:00, 105.88it/s]Loading weights: 100%|██████████| 338/338 [00:03<00:00, 103.21it/s]
+18:09:38 budget 2048: {'tok_per_s': 448.3027198421378, 's_per_text': 0.8322129597266515, 'driver_mem_gb': 9.874046976}
+Loading weights:   0%|          | 0/338 [00:00<?, ?it/s]Loading weights:   0%|          | 1/338 [00:00<04:58,  1.13it/s]Loading weights:  29%|██▉       | 99/338 [00:00<00:01, 135.20it/s]Loading weights:  45%|████▍     | 152/338 [00:01<00:01, 159.88it/s]Loading weights:  57%|█████▋    | 191/338 [00:01<00:00, 176.66it/s]Loading weights:  66%|██████▋   | 224/338 [00:01<00:00, 177.83it/s]Loading weights:  75%|███████▍  | 252/338 [00:01<00:00, 189.31it/s]Loading weights:  82%|████████▏ | 278/338 [00:01<00:00, 194.84it/s]Loading weights:  90%|████████▉ | 303/338 [00:02<00:00, 178.40it/s]Loading weights:  97%|█████████▋| 327/338 [00:02<00:00, 181.62it/s]Loading weights: 100%|██████████| 338/338 [00:02<00:00, 157.32it/s]
+Loading weights:   0%|          | 0/338 [00:00<?, ?it/s]Loading weights:   0%|          | 1/338 [00:01<08:20,  1.49s/it]Loading weights:  47%|████▋     | 159/338 [00:01<00:01, 135.94it/s]Loading weights:  69%|██████▊   | 232/338 [00:02<00:00, 140.91it/s]Loading weights:  83%|████████▎ | 279/338 [00:02<00:00, 106.33it/s]Loading weights:  92%|█████████▏| 310/338 [00:03<00:00, 109.74it/s]Loading weights:  99%|█████████▉| 335/338 [00:03<00:00, 104.56it/s]Loading weights: 100%|██████████| 338/338 [00:03<00:00, 100.10it/s]
+18:11:34 budget 4096: {'tok_per_s': 406.7383564853704, 's_per_text': 0.9172563329339027, 'driver_mem_gb': 9.865658368}
+Loading weights:   0%|          | 0/338 [00:00<?, ?it/s]Loading weights:   0%|          | 1/338 [00:00<05:04,  1.11it/s]Loading weights:  30%|██▉       | 101/338 [00:01<00:01, 137.19it/s]Loading weights:  47%|████▋     | 160/338 [00:01<00:01, 158.37it/s]Loading weights:  59%|█████▉    | 201/338 [00:01<00:00, 175.74it/s]Loading weights:  70%|██████▉   | 235/338 [00:01<00:00, 179.32it/s]Loading weights:  78%|███████▊  | 264/338 [00:01<00:00, 189.35it/s]Loading weights:  86%|████████▌ | 291/338 [00:01<00:00, 179.68it/s]Loading weights:  93%|█████████▎| 315/338 [00:02<00:00, 185.19it/s]Loading weights: 100%|██████████| 338/338 [00:02<00:00, 157.57it/s]
+Loading weights:   0%|          | 0/338 [00:00<?, ?it/s]Loading weights:   0%|          | 1/338 [00:01<06:54,  1.23s/it]Loading weights:  51%|█████     | 171/338 [00:01<00:00, 174.33it/s]Loading weights:  76%|███████▌  | 256/338 [00:02<00:00, 152.06it/s]Loading weights:  91%|█████████▏| 309/338 [00:02<00:00, 154.71it/s]Loading weights: 100%|██████████| 338/338 [00:02<00:00, 135.30it/s]
+18:13:23 budget 8192: {'tok_per_s': 425.6418896886771, 's_per_text': 0.8765193050106367, 'driver_mem_gb': 9.865658368}
+Loading weights:   0%|          | 0/338 [00:00<?, ?it/s]Loading weights:   0%|          | 1/338 [00:00<04:08,  1.35it/s]Loading weights:  19%|█▊        | 63/338 [00:00<00:02, 99.15it/s]Loading weights:  28%|██▊       | 95/338 [00:00<00:01, 131.30it/s]Loading weights:  36%|███▋      | 123/338 [00:01<00:01, 141.08it/s]Loading weights:  43%|████▎     | 147/338 [00:01<00:01, 150.58it/s]Loading weights:  51%|█████     | 172/338 [00:01<00:00, 171.34it/s]Loading weights:  58%|█████▊    | 195/338 [00:01<00:00, 169.29it/s]Loading weights:  65%|██████▍   | 219/338 [00:01<00:00, 180.27it/s]Loading weights:  72%|███████▏  | 243/338 [00:01<00:00, 174.74it/s]Loading weights:  79%|███████▉  | 268/338 [00:01<00:00, 190.44it/s]Loading weights:  86%|████████▌ | 291/338 [00:02<00:00, 184.24it/s]Loading weights:  93%|█████████▎| 315/338 [00:02<00:00, 195.84it/s]Loading weights: 100%|██████████| 338/338 [00:02<00:00, 153.07it/s]
+Loading weights:   0%|          | 0/338 [00:00<?, ?it/s]Loading weights:   0%|          | 1/338 [00:01<06:38,  1.18s/it]Loading weights:  51%|█████     | 171/338 [00:01<00:00, 172.99it/s]Loading weights:  70%|██████▉   | 235/338 [00:01<00:00, 158.81it/s]Loading weights:  82%|████████▏ | 276/338 [00:02<00:00, 156.99it/s]Loading weights:  91%|█████████ | 307/338 [00:02<00:00, 147.40it/s]Loading weights:  98%|█████████▊| 331/338 [00:02<00:00, 146.01it/s]Loading weights: 100%|██████████| 338/338 [00:02<00:00, 134.78it/s]
+18:17:39   persuade_pilot: 257/300 texts, 398 tok/s, 0.966 s/text, nonfinite=0
+18:22:02 {
+  "pair": {
+    "base": "Qwen/Qwen2.5-1.5B",
+    "base_revision": "8faed761d45a263340a0528343f099c05c9a4323",
+    "instruct": "Qwen/Qwen2.5-1.5B-Instruct",
+    "instruct_revision": "989aa7980e4cf806f80c7fef2b1adb7bc71aa306"
+  },
+  "drift": {
+    "texts": 30,
+    "nonfinite_fp16": 0,
+    "max_abs_fp16_head_fp16": {
+      "fastdetectgpt": 0.008909803399776983,
+      "binoculars": 0.000646476249031025
+    },
+    "max_abs_fp16_head_fp32": {
+      "fastdetectgpt": 0.010304154580834446,
+      "binoculars": 0.0006039536422175473
+    },
+    "reference_sd": {
+      "fastdetectgpt": 2.0566395532742883,
+      "binoculars": 0.12044413665718341
+    },
+    "spearman_fp16_vs_ref": {
+      "fastdetectgpt": 1.0,
+      "binoculars": 1.0
+    }
+  },
+  "budget_sweep": {
+    "2048": {
+      "tok_per_s": 448.3027198421378,
+      "s_per_text": 0.8322129597266515,
+      "driver_mem_gb": 9.874046976
+    },
+    "4096": {
+      "tok_per_s": 406.7383564853704,
+      "s_per_text": 0.9172563329339027,
+      "driver_mem_gb": 9.865658368
+    },
+    "8192": {
+      "tok_per_s": 425.6418896886771,
+      "s_per_text": 0.8765193050106367,
+      "driver_mem_gb": 9.865658368
+    }
+  },
+  "chosen_token_budget": 2048,
+  "pilot_runs": {
+    "persuade_pilot": {
+      "texts": 300,
+      "tokens": 120835,
+      "seconds": 304.38407802581787,
+      "nonfinite": 0
+    },
+    "raid_ai_pilot": {
+      "texts": 209,
+      "tokens": 60441,
+      "seconds": 200.14846515655518,
+      "nonfinite": 0
+    }
+  },
+  "driver_mem_gb_after": 6.644432896,
+  "pilot_tok_per_s": 359.29496015576996,
+  "direction_auroc_ai_vs_pilot_essays": {
+    "fastdetectgpt": 0.8387240829346092,
+    "binoculars": 0.8369856459330143
+  },
+  "tokens_to_score": {
+    "raid_human": 4351887,
+    "liang": 48553,
+    "raid_ai": 171337,
+    "persuade": 10397816
+  },
+  "projected_hours": {
+    "raid_human": 3.3645267372409227,
+    "liang": 0.037537249168753346,
+    "raid_ai": 0.1324638984373096,
+    "persuade": 8.038749613882773
+  },
+  "projected_hours_calibration_side": 3.5345278848469857,
+  "fallback_rule": "switch to the 0.5B pair if the calibration side projects > 5 h",
+  "use_fallback": false
+}

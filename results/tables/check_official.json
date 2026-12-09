@@ -1,0 +1,23 @@
+{
+  "texts": 20,
+  "pair": {
+    "base": "Qwen/Qwen2.5-0.5B",
+    "base_revision": "060db6499f32faf8b98477b0a26969ef7d8b9987",
+    "instruct": "Qwen/Qwen2.5-0.5B-Instruct",
+    "instruct_revision": "7ae557604adf67be50417f59c2c2f167def9a775"
+  },
+  "device": "cpu",
+  "dtype": "float32",
+  "max_abs_diff_fdg_vs_official": 1.2487226902502258e-05,
+  "max_abs_diff_bino_vs_official": 0.00011383782978202639,
+  "max_abs_diff_fdg_batched_vs_unbatched": 8.165984415553496e-06,
+  "max_abs_diff_bino_batched_vs_unbatched": 3.861921168413218e-07,
+  "fdg_range": [
+    -2.4642794132232666,
+    4.78355598449707
+  ],
+  "bino_range": [
+    -1.0970127582550049,
+    -0.467532217502594
+  ]
+}

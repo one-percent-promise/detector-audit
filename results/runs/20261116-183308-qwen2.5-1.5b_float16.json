@@ -1,0 +1,211 @@
+{
+  "pair": "primary",
+  "models": {
+    "base": "Qwen/Qwen2.5-1.5B",
+    "base_revision": "8faed761d45a263340a0528343f099c05c9a4323",
+    "instruct": "Qwen/Qwen2.5-1.5B-Instruct",
+    "instruct_revision": "989aa7980e4cf806f80c7fef2b1adb7bc71aa306"
+  },
+  "scoring": {
+    "device": "mps",
+    "dtype": "float16",
+    "max_tokens": 512,
+    "min_tokens": 64,
+    "token_budget": 2048,
+    "pad_multiple": 64,
+    "vocab_chunk_tokens": 128
+  },
+  "device": "mps",
+  "dtype": "float16",
+  "head_fp32": false,
+  "python": "3.11.4 (v3.11.4:d2340ef257, Jun  6 2023, 19:15:51) [Clang 13.0.0 (clang-1300.0.29.30)]",
+  "platform": "macOS-26.6.2-arm64-arm-64bit",
+  "torch": "2.15.0",
+  "transformers": "5.23.0",
+  "code_hash": "5fa5d9c00ace0684",
+  "run_id": "20261116-183308-qwen2.5-1.5b_float16",
+  "start": "Mon Nov 16 18:33:21 2026",
+  "datasets": [
+    "raid_human",
+    "liang",
+    "raid_ai",
+    "persuade"
+  ],
+  "results": {
+    "raid_human": {
+      "texts": 13062,
+      "tokens": 4316336,
+      "seconds": 10549.95566701889,
+      "nonfinite": 0
+    },
+    "liang": {
+      "texts": 179,
+      "tokens": 48553,
+      "seconds": 112.96212315559387,
+      "nonfinite": 0
+    },
+    "raid_ai": {
+      "texts": 550,
+      "tokens": 171337,
+      "seconds": 396.89489579200745,
+      "nonfinite": 0
+    },
+    "persuade_chunk_00": {
+      "texts": 1000,
+      "tokens": 402098,
+      "seconds": 1013.2367179393768,
+      "nonfinite": 0
+    },
+    "persuade_chunk_01": {
+      "texts": 1000,
+      "tokens": 409635,
+      "seconds": 907.2120869159698,
+      "nonfinite": 0
+    },
+    "persuade_chunk_02": {
+      "texts": 1000,
+      "tokens": 402305,
+      "seconds": 886.9742221832275,
+      "nonfinite": 0
+    },
+    "persuade_chunk_03": {
+      "texts": 1000,
+      "tokens": 404640,
+      "seconds": 894.7499299049377,
+      "nonfinite": 0
+    },
+    "persuade_chunk_04": {
+      "texts": 1000,
+      "tokens": 407196,
+      "seconds": 916.9178760051727,
+      "nonfinite": 0
+    },
+    "persuade_chunk_05": {
+      "texts": 1000,
+      "tokens": 408541,
+      "seconds": 907.5574510097504,
+      "nonfinite": 0
+    },
+    "persuade_chunk_06": {
+      "texts": 1000,
+      "tokens": 401999,
+      "seconds": 909.5649700164795,
+      "nonfinite": 0
+    },
+    "persuade_chunk_07": {
+      "texts": 1000,
+      "tokens": 400556,
+      "seconds": 907.1114001274109,
+      "nonfinite": 0
+    },
+    "persuade_chunk_08": {
+      "texts": 1000,
+      "tokens": 404300,
+      "seconds": 949.3254709243774,
+      "nonfinite": 0
+    },
+    "persuade_chunk_09": {
+      "texts": 1000,
+      "tokens": 398556,
+      "seconds": 878.3388950824738,
+      "nonfinite": 0
+    },
+    "persuade_chunk_10": {
+      "texts": 1000,
+      "tokens": 401776,
+      "seconds": 896.1143410205841,
+      "nonfinite": 0
+    },
+    "persuade_chunk_11": {
+      "texts": 1000,
+      "tokens": 403633,
+      "seconds": 890.67160820961,
+      "nonfinite": 0
+    },
+    "persuade_chunk_12": {
+      "texts": 1000,
+      "tokens": 402970,
+      "seconds": 886.6389951705933,
+      "nonfinite": 0
+    },
+    "persuade_chunk_13": {
+      "texts": 1000,
+      "tokens": 410932,
+      "seconds": 921.2831978797913,
+      "nonfinite": 0
+    },
+    "persuade_chunk_14": {
+      "texts": 1000,
+      "tokens": 406702,
+      "seconds": 908.095447063446,
+      "nonfinite": 0
+    },
+    "persuade_chunk_15": {
+      "texts": 1000,
+      "tokens": 405384,
+      "seconds": 896.5374162197113,
+      "nonfinite": 0
+    },
+    "persuade_chunk_16": {
+      "texts": 1000,
+      "tokens": 409437,
+      "seconds": 902.5514860153198,
+      "nonfinite": 0
+    },
+    "persuade_chunk_17": {
+      "texts": 1000,
+      "tokens": 400804,
+      "seconds": 889.8927948474884,
+      "nonfinite": 0
+    },
+    "persuade_chunk_18": {
+      "texts": 1000,
+      "tokens": 406158,
+      "seconds": 899.3390190601349,
+      "nonfinite": 0
+    },
+    "persuade_chunk_19": {
+      "texts": 1000,
+      "tokens": 408719,
+      "seconds": 899.3095028400421,
+      "nonfinite": 0
+    },
+    "persuade_chunk_20": {
+      "texts": 1000,
+      "tokens": 406425,
+      "seconds": 889.2691299915314,
+      "nonfinite": 0
+    },
+    "persuade_chunk_21": {
+      "texts": 1000,
+      "tokens": 402219,
+      "seconds": 892.7207999229431,
+      "nonfinite": 0
+    },
+    "persuade_chunk_22": {
+      "texts": 1000,
+      "tokens": 405285,
+      "seconds": 904.2002837657928,
+      "nonfinite": 0
+    },
+    "persuade_chunk_23": {
+      "texts": 1000,
+      "tokens": 400748,
+      "seconds": 895.7298090457916,
+      "nonfinite": 0
+    },
+    "persuade_chunk_24": {
+      "texts": 1000,
+      "tokens": 405134,
+      "seconds": 891.2656698226929,
+      "nonfinite": 0
+    },
+    "persuade_chunk_25": {
+      "texts": 696,
+      "tokens": 281664,
+      "seconds": 635.3395991325378,
+      "nonfinite": 0
+    }
+  },
+  "end": "Tue Nov 17 04:06:28 2026"
+}

@@ -1,0 +1,170 @@
+W1116 18:22:42.974000 82920 torch/distributed/elastic/multiprocessing/redirects.py:35] NOTE: Redirects are currently not supported in MacOs.
+Loading weights:   0%|          | 0/338 [00:00<?, ?it/s]Loading weights:   0%|          | 1/338 [00:01<06:10,  1.10s/it]Loading weights:  54%|█████▍    | 183/338 [00:01<00:00, 203.17it/s]Loading weights:  79%|███████▊  | 266/338 [00:01<00:00, 178.00it/s]Loading weights:  94%|█████████▍| 318/338 [00:02<00:00, 119.44it/s]Loading weights: 100%|██████████| 338/338 [00:02<00:00, 124.03it/s]
+Loading weights:   0%|          | 0/338 [00:00<?, ?it/s]Loading weights:   0%|          | 1/338 [00:01<10:27,  1.86s/it]Loading weights:  51%|█████     | 171/338 [00:02<00:01, 115.92it/s]Loading weights:  68%|██████▊   | 231/338 [00:02<00:01, 105.44it/s]Loading weights:  79%|███████▉  | 268/338 [00:03<00:00, 82.32it/s] Loading weights:  86%|████████▋ | 292/338 [00:03<00:00, 78.18it/s]Loading weights:  92%|█████████▏| 310/338 [00:04<00:00, 77.48it/s]Loading weights:  96%|█████████▌| 325/338 [00:04<00:00, 74.70it/s]Loading weights: 100%|█████████▉| 337/338 [00:04<00:00, 73.94it/s]Loading weights: 100%|██████████| 338/338 [00:04<00:00, 73.54it/s]
+18:22:53 run 20261116-182239-qwen2.5-1.5b_float16 on mps float16
+18:24:54   raid_human: 264/13326 texts, 322 tok/s, 0.419 s/text, nonfinite=0
+/Library/Frameworks/Python.framework/Versions/3.11/lib/python3.11/multiprocessing/resource_tracker.py:224: UserWarning: resource_tracker: There appear to be 1 leaked semaphore objects to clean up at shutdown
+  warnings.warn('resource_tracker: There appear to be %d '
+W1116 18:33:11.171000 84112 torch/distributed/elastic/multiprocessing/redirects.py:35] NOTE: Redirects are currently not supported in MacOs.
+Loading weights:   0%|          | 0/338 [00:00<?, ?it/s]Loading weights:   0%|          | 1/338 [00:01<05:54,  1.05s/it]Loading weights:  54%|█████▍    | 183/338 [00:01<00:00, 210.69it/s]Loading weights:  78%|███████▊  | 265/338 [00:01<00:00, 213.09it/s]Loading weights:  95%|█████████▍| 320/338 [00:01<00:00, 196.65it/s]Loading weights: 100%|██████████| 338/338 [00:01<00:00, 172.38it/s]
+Loading weights:   0%|          | 0/338 [00:00<?, ?it/s]Loading weights:   0%|          | 1/338 [00:01<08:43,  1.55s/it]Loading weights:  52%|█████▏    | 175/338 [00:01<00:01, 147.08it/s]Loading weights:  82%|████████▏ | 278/338 [00:02<00:00, 105.11it/s]Loading weights: 100%|██████████| 338/338 [00:03<00:00, 88.66it/s] Loading weights: 100%|██████████| 338/338 [00:04<00:00, 84.36it/s]
+18:33:21 run 20261116-183308-qwen2.5-1.5b_float16 on mps float16
+18:35:25   raid_human: 260/13062 texts, 366 tok/s, 0.441 s/text, nonfinite=0
+18:37:15   raid_human: 520/13062 texts, 383 tok/s, 0.432 s/text, nonfinite=0
+18:39:11   raid_human: 780/13062 texts, 390 tok/s, 0.436 s/text, nonfinite=0
+18:40:58   raid_human: 1039/13062 texts, 406 tok/s, 0.430 s/text, nonfinite=0
+18:43:21   raid_human: 1295/13062 texts, 392 tok/s, 0.456 s/text, nonfinite=0
+18:45:45   raid_human: 1551/13062 texts, 387 tok/s, 0.474 s/text, nonfinite=0
+18:48:06   raid_human: 1807/13062 texts, 387 tok/s, 0.484 s/text, nonfinite=0
+18:50:24   raid_human: 2063/13062 texts, 389 tok/s, 0.491 s/text, nonfinite=0
+18:52:59   raid_human: 2319/13062 texts, 387 tok/s, 0.504 s/text, nonfinite=0
+18:55:17   raid_human: 2575/13062 texts, 391 tok/s, 0.507 s/text, nonfinite=0
+18:57:33   raid_human: 2831/13062 texts, 396 tok/s, 0.510 s/text, nonfinite=0
+18:59:50   raid_human: 3087/13062 texts, 401 tok/s, 0.512 s/text, nonfinite=0
+19:02:29   raid_human: 3343/13062 texts, 400 tok/s, 0.520 s/text, nonfinite=0
+19:05:03   raid_human: 3599/13062 texts, 402 tok/s, 0.526 s/text, nonfinite=0
+19:08:00   raid_human: 3859/13062 texts, 399 tok/s, 0.536 s/text, nonfinite=0
+19:11:15   raid_human: 4117/13062 texts, 395 tok/s, 0.550 s/text, nonfinite=0
+19:14:15   raid_human: 4375/13062 texts, 393 tok/s, 0.559 s/text, nonfinite=0
+19:17:23   raid_human: 4633/13062 texts, 392 tok/s, 0.568 s/text, nonfinite=0
+19:20:28   raid_human: 4891/13062 texts, 391 tok/s, 0.576 s/text, nonfinite=0
+19:23:36   raid_human: 5149/13062 texts, 391 tok/s, 0.584 s/text, nonfinite=0
+19:26:40   raid_human: 5407/13062 texts, 391 tok/s, 0.590 s/text, nonfinite=0
+19:29:47   raid_human: 5665/13062 texts, 392 tok/s, 0.596 s/text, nonfinite=0
+19:32:45   raid_human: 5923/13062 texts, 393 tok/s, 0.600 s/text, nonfinite=0
+19:35:50   raid_human: 6181/13062 texts, 394 tok/s, 0.605 s/text, nonfinite=0
+19:40:00   raid_human: 6439/13062 texts, 390 tok/s, 0.620 s/text, nonfinite=0
+19:43:13   raid_human: 6697/13062 texts, 391 tok/s, 0.625 s/text, nonfinite=0
+19:46:28   raid_human: 6955/13062 texts, 392 tok/s, 0.629 s/text, nonfinite=0
+19:49:55   raid_human: 7213/13062 texts, 392 tok/s, 0.636 s/text, nonfinite=0
+19:53:34   raid_human: 7473/13062 texts, 392 tok/s, 0.643 s/text, nonfinite=0
+19:57:13   raid_human: 7733/13062 texts, 392 tok/s, 0.649 s/text, nonfinite=0
+20:01:11   raid_human: 7993/13062 texts, 391 tok/s, 0.658 s/text, nonfinite=0
+20:05:25   raid_human: 8253/13062 texts, 390 tok/s, 0.668 s/text, nonfinite=0
+20:09:31   raid_human: 8513/13062 texts, 389 tok/s, 0.677 s/text, nonfinite=0
+20:15:07   raid_human: 8773/13062 texts, 383 tok/s, 0.695 s/text, nonfinite=0
+20:18:52   raid_human: 9033/13062 texts, 384 tok/s, 0.700 s/text, nonfinite=0
+20:22:38   raid_human: 9293/13062 texts, 386 tok/s, 0.705 s/text, nonfinite=0
+20:26:34   raid_human: 9550/13062 texts, 387 tok/s, 0.710 s/text, nonfinite=0
+20:30:47   raid_human: 9806/13062 texts, 388 tok/s, 0.718 s/text, nonfinite=0
+20:34:57   raid_human: 10062/13062 texts, 389 tok/s, 0.724 s/text, nonfinite=0
+20:39:17   raid_human: 10318/13062 texts, 390 tok/s, 0.731 s/text, nonfinite=0
+20:43:41   raid_human: 10574/13062 texts, 391 tok/s, 0.739 s/text, nonfinite=0
+20:48:16   raid_human: 10830/13062 texts, 393 tok/s, 0.747 s/text, nonfinite=0
+20:52:58   raid_human: 11086/13062 texts, 395 tok/s, 0.755 s/text, nonfinite=0
+20:57:33   raid_human: 11342/13062 texts, 398 tok/s, 0.762 s/text, nonfinite=0
+21:02:10   raid_human: 11598/13062 texts, 400 tok/s, 0.769 s/text, nonfinite=0
+21:06:49   raid_human: 11854/13062 texts, 402 tok/s, 0.776 s/text, nonfinite=0
+21:11:44   raid_human: 12110/13062 texts, 403 tok/s, 0.784 s/text, nonfinite=0
+21:16:23   raid_human: 12366/13062 texts, 405 tok/s, 0.790 s/text, nonfinite=0
+21:21:22   raid_human: 12622/13062 texts, 406 tok/s, 0.798 s/text, nonfinite=0
+21:26:01   raid_human: 12878/13062 texts, 408 tok/s, 0.804 s/text, nonfinite=0
+21:29:23 raid_human: {'texts': 13062, 'tokens': 4316336, 'seconds': 10549.95566701889, 'nonfinite': 0}
+21:31:17 liang: {'texts': 179, 'tokens': 48553, 'seconds': 112.96212315559387, 'nonfinite': 0}
+21:33:15   raid_ai: 258/550 texts, 412 tok/s, 0.457 s/text, nonfinite=0
+21:37:17   raid_ai: 516/550 texts, 429 tok/s, 0.696 s/text, nonfinite=0
+21:37:54 raid_ai: {'texts': 550, 'tokens': 171337, 'seconds': 396.89489579200745, 'nonfinite': 0}
+21:40:34   persuade: 258/1000 texts, 406 tok/s, 0.613 s/text, nonfinite=0
+21:44:20   persuade: 516/1000 texts, 416 tok/s, 0.744 s/text, nonfinite=0
+21:49:12   persuade: 772/1000 texts, 422 tok/s, 0.876 s/text, nonfinite=0
+21:54:49 persuade chunk 0: {'texts': 1000, 'tokens': 402098, 'seconds': 1013.2367179393768, 'nonfinite': 0}
+21:57:27   persuade: 256/1000 texts, 416 tok/s, 0.608 s/text, nonfinite=0
+22:01:13   persuade: 514/1000 texts, 429 tok/s, 0.744 s/text, nonfinite=0
+22:05:51   persuade: 770/1000 texts, 442 tok/s, 0.858 s/text, nonfinite=0
+22:09:58 persuade chunk 1: {'texts': 1000, 'tokens': 409635, 'seconds': 907.2120869159698, 'nonfinite': 0}
+22:12:30   persuade: 260/1000 texts, 426 tok/s, 0.579 s/text, nonfinite=0
+22:16:11   persuade: 517/1000 texts, 431 tok/s, 0.718 s/text, nonfinite=0
+22:20:43   persuade: 773/1000 texts, 444 tok/s, 0.833 s/text, nonfinite=0
+22:24:47 persuade chunk 2: {'texts': 1000, 'tokens': 402305, 'seconds': 886.9742221832275, 'nonfinite': 0}
+22:27:19   persuade: 260/1000 texts, 426 tok/s, 0.579 s/text, nonfinite=0
+22:31:01   persuade: 517/1000 texts, 433 tok/s, 0.721 s/text, nonfinite=0
+22:35:37   persuade: 773/1000 texts, 445 tok/s, 0.839 s/text, nonfinite=0
+22:39:43 persuade chunk 3: {'texts': 1000, 'tokens': 404640, 'seconds': 894.7499299049377, 'nonfinite': 0}
+22:42:18   persuade: 258/1000 texts, 426 tok/s, 0.594 s/text, nonfinite=0
+22:46:07   persuade: 517/1000 texts, 431 tok/s, 0.740 s/text, nonfinite=0
+22:50:42   persuade: 773/1000 texts, 443 tok/s, 0.851 s/text, nonfinite=0
+22:55:01 persuade chunk 4: {'texts': 1000, 'tokens': 407196, 'seconds': 916.9178760051727, 'nonfinite': 0}
+22:57:39   persuade: 260/1000 texts, 423 tok/s, 0.600 s/text, nonfinite=0
+23:01:26   persuade: 517/1000 texts, 432 tok/s, 0.741 s/text, nonfinite=0
+23:06:04   persuade: 773/1000 texts, 442 tok/s, 0.856 s/text, nonfinite=0
+23:10:11 persuade chunk 5: {'texts': 1000, 'tokens': 408541, 'seconds': 907.5574510097504, 'nonfinite': 0}
+23:12:41   persuade: 256/1000 texts, 424 tok/s, 0.581 s/text, nonfinite=0
+23:16:22   persuade: 512/1000 texts, 425 tok/s, 0.722 s/text, nonfinite=0
+23:21:06   persuade: 768/1000 texts, 433 tok/s, 0.851 s/text, nonfinite=0
+23:25:22 persuade chunk 6: {'texts': 1000, 'tokens': 401999, 'seconds': 909.5649700164795, 'nonfinite': 0}
+23:27:52   persuade: 256/1000 texts, 419 tok/s, 0.581 s/text, nonfinite=0
+23:31:29   persuade: 512/1000 texts, 429 tok/s, 0.714 s/text, nonfinite=0
+23:36:04   persuade: 768/1000 texts, 440 tok/s, 0.834 s/text, nonfinite=0
+23:40:31 persuade chunk 7: {'texts': 1000, 'tokens': 400556, 'seconds': 907.1114001274109, 'nonfinite': 0}
+23:43:06   persuade: 256/1000 texts, 418 tok/s, 0.601 s/text, nonfinite=0
+23:47:38   persuade: 513/1000 texts, 377 tok/s, 0.830 s/text, nonfinite=0
+23:52:13   persuade: 769/1000 texts, 408 tok/s, 0.911 s/text, nonfinite=0
+23:56:22 persuade chunk 8: {'texts': 1000, 'tokens': 404300, 'seconds': 949.3254709243774, 'nonfinite': 0}
+23:58:53   persuade: 256/1000 texts, 417 tok/s, 0.587 s/text, nonfinite=0
+00:02:25   persuade: 512/1000 texts, 429 tok/s, 0.706 s/text, nonfinite=0
+00:06:54   persuade: 768/1000 texts, 444 tok/s, 0.821 s/text, nonfinite=0
+00:11:02 persuade chunk 9: {'texts': 1000, 'tokens': 398556, 'seconds': 878.3388950824738, 'nonfinite': 0}
+00:13:30   persuade: 258/1000 texts, 429 tok/s, 0.571 s/text, nonfinite=0
+00:17:09   persuade: 516/1000 texts, 434 tok/s, 0.710 s/text, nonfinite=0
+00:21:45   persuade: 772/1000 texts, 444 tok/s, 0.831 s/text, nonfinite=0
+00:25:59 persuade chunk 10: {'texts': 1000, 'tokens': 401776, 'seconds': 896.1143410205841, 'nonfinite': 0}
+00:28:31   persuade: 257/1000 texts, 432 tok/s, 0.583 s/text, nonfinite=0
+00:32:08   persuade: 513/1000 texts, 433 tok/s, 0.716 s/text, nonfinite=0
+00:36:43   persuade: 769/1000 texts, 445 tok/s, 0.835 s/text, nonfinite=0
+00:40:52 persuade chunk 11: {'texts': 1000, 'tokens': 403633, 'seconds': 890.67160820961, 'nonfinite': 0}
+00:43:20   persuade: 258/1000 texts, 430 tok/s, 0.568 s/text, nonfinite=0
+00:47:04   persuade: 517/1000 texts, 433 tok/s, 0.717 s/text, nonfinite=0
+00:51:36   persuade: 773/1000 texts, 446 tok/s, 0.831 s/text, nonfinite=0
+00:55:40 persuade chunk 12: {'texts': 1000, 'tokens': 402970, 'seconds': 886.6389951705933, 'nonfinite': 0}
+00:58:11   persuade: 257/1000 texts, 434 tok/s, 0.583 s/text, nonfinite=0
+01:02:00   persuade: 516/1000 texts, 438 tok/s, 0.734 s/text, nonfinite=0
+01:06:44   persuade: 772/1000 texts, 444 tok/s, 0.858 s/text, nonfinite=0
+01:11:03 persuade chunk 13: {'texts': 1000, 'tokens': 410932, 'seconds': 921.2831978797913, 'nonfinite': 0}
+01:13:41   persuade: 260/1000 texts, 425 tok/s, 0.602 s/text, nonfinite=0
+01:17:23   persuade: 516/1000 texts, 433 tok/s, 0.734 s/text, nonfinite=0
+01:21:56   persuade: 772/1000 texts, 445 tok/s, 0.844 s/text, nonfinite=0
+01:26:13 persuade chunk 14: {'texts': 1000, 'tokens': 406702, 'seconds': 908.095447063446, 'nonfinite': 0}
+01:28:45   persuade: 257/1000 texts, 428 tok/s, 0.587 s/text, nonfinite=0
+01:32:29   persuade: 515/1000 texts, 433 tok/s, 0.727 s/text, nonfinite=0
+01:37:04   persuade: 771/1000 texts, 444 tok/s, 0.842 s/text, nonfinite=0
+01:41:11 persuade chunk 15: {'texts': 1000, 'tokens': 405384, 'seconds': 896.5374162197113, 'nonfinite': 0}
+01:43:50   persuade: 259/1000 texts, 422 tok/s, 0.608 s/text, nonfinite=0
+01:47:35   persuade: 516/1000 texts, 432 tok/s, 0.742 s/text, nonfinite=0
+01:52:11   persuade: 772/1000 texts, 444 tok/s, 0.853 s/text, nonfinite=0
+01:56:15 persuade chunk 16: {'texts': 1000, 'tokens': 409437, 'seconds': 902.5514860153198, 'nonfinite': 0}
+01:58:46   persuade: 258/1000 texts, 421 tok/s, 0.579 s/text, nonfinite=0
+02:02:22   persuade: 515/1000 texts, 431 tok/s, 0.709 s/text, nonfinite=0
+02:06:59   persuade: 771/1000 texts, 442 tok/s, 0.833 s/text, nonfinite=0
+02:11:07 persuade chunk 17: {'texts': 1000, 'tokens': 400804, 'seconds': 889.8927948474884, 'nonfinite': 0}
+02:13:37   persuade: 256/1000 texts, 436 tok/s, 0.582 s/text, nonfinite=0
+02:17:22   persuade: 512/1000 texts, 432 tok/s, 0.730 s/text, nonfinite=0
+02:21:58   persuade: 768/1000 texts, 442 tok/s, 0.846 s/text, nonfinite=0
+02:26:08 persuade chunk 18: {'texts': 1000, 'tokens': 406158, 'seconds': 899.3390190601349, 'nonfinite': 0}
+02:28:42   persuade: 260/1000 texts, 432 tok/s, 0.588 s/text, nonfinite=0
+02:32:30   persuade: 518/1000 texts, 435 tok/s, 0.734 s/text, nonfinite=0
+02:37:05   persuade: 774/1000 texts, 447 tok/s, 0.847 s/text, nonfinite=0
+02:41:09 persuade chunk 19: {'texts': 1000, 'tokens': 408719, 'seconds': 899.3095028400421, 'nonfinite': 0}
+02:43:37   persuade: 256/1000 texts, 431 tok/s, 0.572 s/text, nonfinite=0
+02:47:18   persuade: 512/1000 texts, 437 tok/s, 0.717 s/text, nonfinite=0
+02:51:51   persuade: 768/1000 texts, 449 tok/s, 0.834 s/text, nonfinite=0
+02:56:00 persuade chunk 20: {'texts': 1000, 'tokens': 406425, 'seconds': 889.2691299915314, 'nonfinite': 0}
+02:58:33   persuade: 260/1000 texts, 429 tok/s, 0.582 s/text, nonfinite=0
+03:02:15   persuade: 519/1000 texts, 429 tok/s, 0.721 s/text, nonfinite=0
+03:06:50   persuade: 775/1000 texts, 442 tok/s, 0.837 s/text, nonfinite=0
+03:10:54 persuade chunk 21: {'texts': 1000, 'tokens': 402219, 'seconds': 892.7207999229431, 'nonfinite': 0}
+03:13:28   persuade: 260/1000 texts, 428 tok/s, 0.585 s/text, nonfinite=0
+03:17:13   persuade: 518/1000 texts, 430 tok/s, 0.728 s/text, nonfinite=0
+03:21:52   persuade: 774/1000 texts, 441 tok/s, 0.848 s/text, nonfinite=0
+03:26:00 persuade chunk 22: {'texts': 1000, 'tokens': 405285, 'seconds': 904.2002837657928, 'nonfinite': 0}
+03:28:29   persuade: 260/1000 texts, 429 tok/s, 0.567 s/text, nonfinite=0
+03:32:09   persuade: 516/1000 texts, 432 tok/s, 0.711 s/text, nonfinite=0
+03:36:42   persuade: 772/1000 texts, 444 tok/s, 0.829 s/text, nonfinite=0
+03:40:58 persuade chunk 23: {'texts': 1000, 'tokens': 400748, 'seconds': 895.7298090457916, 'nonfinite': 0}
+03:43:29   persuade: 259/1000 texts, 428 tok/s, 0.578 s/text, nonfinite=0
+03:47:09   persuade: 515/1000 texts, 433 tok/s, 0.718 s/text, nonfinite=0
+03:51:45   persuade: 771/1000 texts, 446 tok/s, 0.837 s/text, nonfinite=0
+03:55:51 persuade chunk 24: {'texts': 1000, 'tokens': 405134, 'seconds': 891.2656698226929, 'nonfinite': 0}
+03:58:39   persuade: 258/696 texts, 426 tok/s, 0.647 s/text, nonfinite=0
+04:03:02   persuade: 514/696 texts, 438 tok/s, 0.837 s/text, nonfinite=0
+04:06:27 persuade chunk 25: {'texts': 696, 'tokens': 281664, 'seconds': 635.3395991325378, 'nonfinite': 0}
+04:06:28 all done

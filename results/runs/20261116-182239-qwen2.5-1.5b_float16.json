@@ -1,0 +1,35 @@
+{
+  "pair": "primary",
+  "models": {
+    "base": "Qwen/Qwen2.5-1.5B",
+    "base_revision": "8faed761d45a263340a0528343f099c05c9a4323",
+    "instruct": "Qwen/Qwen2.5-1.5B-Instruct",
+    "instruct_revision": "989aa7980e4cf806f80c7fef2b1adb7bc71aa306"
+  },
+  "scoring": {
+    "device": "mps",
+    "dtype": "float16",
+    "max_tokens": 512,
+    "min_tokens": 64,
+    "token_budget": 2048,
+    "pad_multiple": 64,
+    "vocab_chunk_tokens": 512
+  },
+  "device": "mps",
+  "dtype": "float16",
+  "head_fp32": false,
+  "python": "3.11.4 (v3.11.4:d2340ef257, Jun  6 2023, 19:15:51) [Clang 13.0.0 (clang-1300.0.29.30)]",
+  "platform": "macOS-26.6.2-arm64-arm-64bit",
+  "torch": "2.15.0",
+  "transformers": "5.23.0",
+  "code_hash": "49427782f532ab68",
+  "run_id": "20261116-182239-qwen2.5-1.5b_float16",
+  "start": "Mon Nov 16 18:22:53 2026",
+  "datasets": [
+    "raid_human",
+    "liang",
+    "raid_ai",
+    "persuade"
+  ],
+  "results": {}
+}

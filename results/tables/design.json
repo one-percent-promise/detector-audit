@@ -1,0 +1,91 @@
+{
+  "seed": 261,
+  "tokenizer": "Qwen/Qwen2.5-1.5B",
+  "min_tokens": 64,
+  "max_tokens": 512,
+  "raid_human": {
+    "total": 13371,
+    "excluded_short": 45,
+    "excluded_by_domain": {
+      "reviews": 45
+    },
+    "share_truncated": 0.153
+  },
+  "raid_ai": {
+    "generators": [
+      "chatgpt",
+      "cohere",
+      "cohere-chat",
+      "gpt2",
+      "gpt3",
+      "gpt4",
+      "llama-chat",
+      "mistral",
+      "mistral-chat",
+      "mpt",
+      "mpt-chat"
+    ],
+    "pilot": 209,
+    "main": 550
+  },
+  "liang": {
+    "TOEFL": {
+      "total": 91,
+      "excluded_short": 0,
+      "median_tokens": 119.0
+    },
+    "Hewlett": {
+      "total": 88,
+      "excluded_short": 0,
+      "median_tokens": 463.0
+    }
+  },
+  "persuade": {
+    "total": 25996,
+    "excluded_short": 0,
+    "excluded_short_by_ell": {},
+    "share_truncated": 0.3591,
+    "median_tokens_by_ell": {
+      "ELL": 377.0,
+      "missing": 463.0,
+      "other": 437.0
+    },
+    "pilot": 300,
+    "pilot_by_ell": {
+      "other": 258,
+      "ELL": 28,
+      "missing": 14
+    },
+    "audit": 25696,
+    "audit_by_ell": {
+      "other": 22193,
+      "ELL": 2216,
+      "missing": 1287
+    },
+    "chunks": 26,
+    "fold_sizes": {
+      "0": 5137,
+      "1": 5142,
+      "2": 5146,
+      "3": 5137,
+      "4": 5134
+    }
+  },
+  "calibration": {
+    "alpha": 0.01,
+    "n_cal": 9328,
+    "n_holdout": 3998,
+    "k": 9236,
+    "beta": [
+      93,
+      9236
+    ],
+    "gate_interval_95": [
+      26,
+      55
+    ],
+    "h1_m_full": 25696,
+    "h1_critical_full_holm_strictest": 331,
+    "h1_critical_full_5pct": 310
+  }
+}

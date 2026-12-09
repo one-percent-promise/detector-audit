@@ -1,0 +1,9 @@
+{
+  "note": "Descriptive counts cited in the final report, from the processed audit manifest.",
+  "audit_essays": 25696,
+  "own_prompt_calibration_size": {
+    "min": 924,
+    "max": 1714
+  },
+  "shortest_audit_essay_tokens": 158
+}
