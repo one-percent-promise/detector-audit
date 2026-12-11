@@ -108,7 +108,6 @@ November 2026, already described the frozen contract and the confirmatory run.
 | `results/figures/` | report figures as PDF and PNG |
 | `results/runs/` | metadata and logs of the pilot, the core scoring run and the confirmatory analysis |
 | `docs/` | the evaluation contract, the decision log and the pilot report |
-| `LICENSE` | MIT license for our own code |
 | `LICENSES/` | license texts for the copied upstream code |
 
 ## Reproduce
@@ -209,7 +208,7 @@ We changed none of the data. We computed statistics from it and publish only tho
 
 ## License
 
-Our own code and documentation are under the MIT license in `LICENSE`. The three functions in
+We keep all rights to our own code and documentation. The three functions in
 `scripts/official_reference.py` are copied unchanged from the official Binoculars and
 Fast-DetectGPT code and keep their original licenses, whose full texts are in `LICENSES/`. The
 datasets and models keep the licenses listed above.
